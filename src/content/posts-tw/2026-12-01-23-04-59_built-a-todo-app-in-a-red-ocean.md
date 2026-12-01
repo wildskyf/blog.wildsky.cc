@@ -18,7 +18,7 @@ tags: ["ChasingList", "AI"]
 2. 伴侶的力勸：就算沒有其他人用，只要能讓自己滿意，這樣不是很酷嗎？
 3. 我總是會忘東忘西，真的需要記下來
 4. 開源自架的 [Vikunja](https://vikunja.io) 和一些常見的 to-do app 真的都用不太順手
-5. iPhone 內建的 reminder⋯ 除了體驗差之外，我公司電腦也不給登入 Apple ID，因此也用不了
+5. iPhone 內建的提醒事項⋯ 除了體驗差之外，我公司電腦也不給登入 Apple ID，因此也用不了
 6. 我很懷念以前高中、大學時期用 Wunderlist 的感覺
 7. AI 越來越強大，語言隔閡也越來越被消弭了
 8. 我實在很想讓 Agent 能幫我記錄 & 處理待辦
@@ -36,14 +36,13 @@ tags: ["ChasingList", "AI"]
 
 老實說看到消息的當下是又歡喜又悲傷的。
 
-當初 2015 年收購 Wunderlist 其實就預見了他會被關掉的那天，而 2020 年果然[發生](https://techcrunch.com/2019/12/09/microsoft-to-finally-shut-down-to-do-list-app-wunderlist-on-may-6-2020)。
+當初 2015 年收購 Wunderlist 其實就預見了它會被關掉的那天，而 2020 年果然[發生](https://techcrunch.com/2019/12/09/microsoft-to-finally-shut-down-to-do-list-app-wunderlist-on-may-6-2020)。
 
 但沒想到他們連 [To Do App 也收掉了](https://support.microsoft.com/en-au/planner/to-do-to-planner)。不知道是什麼原因。
 
 不過這大概也是某種天意（？），上天在跟我說：大好時機來了！（[從 Microsoft To Do 搬過來](https://chasing.everflow.biz/from-todo/)）
 
 不過這個應用仍是紅海，可能還是優先專注滿足自己的需求吧。
-
 
 ### 在上架審核通過時真的很開心
 
