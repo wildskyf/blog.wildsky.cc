@@ -88,6 +88,6 @@ Apple 在上架時還會幫開發者產生一個 App is launched 影片，看起
 
 ---
 
-如果你也在找新的 To-do App，歡迎來試試 [ChasingList](https://chasing.everflow.biz)～有 [iOS](https://apps.apple.com/tw/app/chasinglist/id6837705140) 和 [web](https://chasinglist.everflow.biz) 版，裝好就能用，不用先辦帳號。
+如果你也在找新的 To-do App，歡迎來試試 [ChasingList](https://chasing.everflow.biz)～有 [iOS](https://apps.apple.com/tw/app/chasinglist/id6837705140) 和 [web](https://chasinglist.everflow.biz) 版。
 
 想要什麼功能，也歡迎去[投票](https://chasinglist.everflow.biz/vote)跟我說！
