@@ -84,7 +84,7 @@ const relatedPosts = selectRelatedPosts(entry, sameLanguageEntries).map(
     <Content />
   </Article>
 
-  <FediComments />
   <RelatedPosts lang={lang} posts={relatedPosts} />
   <AuthorBio lang={lang} />
+  <FediComments />
 </PageLayout>
