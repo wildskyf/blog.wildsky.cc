@@ -80,7 +80,7 @@ I'm also planning to build automatic export to some cloud drive later～
 
 ### Feature voting
 
-Once, while chatting with my partner, they suggested letting users decide which features get built first.
+Once, while chatting with my partner, she suggested letting users decide which features get built first.
 
 I thought that was brilliant!
 
