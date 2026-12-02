@@ -277,10 +277,21 @@ const anchorLabel = currentLocale === 'en' ? 'Link to this section:' : '連結�
   }
 
   /* Opt-in wide cover (frontmatter feature_image_wide): breaks out of the 720px column
-     to at most 1080px, centred on the column, never wider than the viewport gutters. */
+     to at most 1280px, centred on the column, never wider than the viewport gutters. */
   .ds-figure--wide {
-    --wide: min(1080px, 100vw - var(--page-gutter) * 2);
+    --wide: min(1280px, 100vw - var(--page-gutter) * 2);
     width: var(--wide);
+  }
+
+  /* On desktop keep 80px each side clear so the cover never runs under the depth gauge,
+     but never shrink below the text column. */
+  @media (min-width: 768px) {
+    .ds-figure--wide {
+      --wide: max(100%, min(1280px, 100vw - 160px));
+    }
+  }
+
+  .ds-figure--wide {
     margin-left: calc((100% - var(--wide)) / 2);
   }
 
