@@ -83,7 +83,7 @@ I also considered going file-over-app, but because I wanted multi-user collabora
 
 Instead, I supported an [export feature](https://chasing.everflow.biz/en/support/) from the very first beta. I want people who use the app to be able to leave at any time. (Though I still haven't implemented import, haha...)
 
-<img src="/images/chasinglist-ios-export-settings.jpg" alt="Export options in ChasingList settings" width="320" style="margin: 0 auto;" loading="lazy" />
+<img src="/images/chasinglist-ios-export-settings.jpg" alt="Export options in ChasingList settings" width="320" style="margin: 0 auto 24px;" loading="lazy" />
 
 I'm also planning to build automatic export to some cloud drive later～
 

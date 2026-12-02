@@ -139,9 +139,9 @@ const anchorLabel = currentLocale === 'en' ? 'Link to this section:' : '連結�
   });
 
   // Click-to-zoom: open article images (cover and body) full size in a modal dialog.
-  // Images wrapped in a link keep their link behaviour.
+  // Images wrapped in a link keep their link behaviour; a wide cover is already large enough.
   const zoomable = document.querySelectorAll<HTMLImageElement>(
-    '.ds-figure img, .ds-prose img',
+    '.ds-figure:not(.ds-figure--wide) img, .ds-prose img',
   );
   if (zoomable.length) {
     const dialog = document.createElement('dialog');
@@ -151,7 +151,11 @@ const anchorLabel = currentLocale === 'en' ? 'Link to this section:' : '連結�
     document.body.append(dialog);
     // Any click closes it, including on the backdrop; Esc is handled by <dialog>.
     dialog.addEventListener('click', () => dialog.close());
-    dialog.addEventListener('close', () => full.removeAttribute('src'));
+    // Lock page scroll while open so the article does not move behind the overlay.
+    dialog.addEventListener('close', () => {
+      full.removeAttribute('src');
+      document.documentElement.style.removeProperty('overflow');
+    });
 
     zoomable.forEach((img) => {
       if (img.closest('a')) return;
@@ -161,6 +165,7 @@ const anchorLabel = currentLocale === 'en' ? 'Link to this section:' : '連結�
       const open = () => {
         full.src = img.currentSrc || img.src;
         full.alt = img.alt;
+        document.documentElement.style.overflow = 'hidden';
         dialog.showModal();
       };
       img.addEventListener('click', open);

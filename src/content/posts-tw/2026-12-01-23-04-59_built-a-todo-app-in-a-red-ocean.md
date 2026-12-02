@@ -84,7 +84,7 @@ Apple 在上架時還會幫開發者產生一個 App is launched 影片，看起
 
 取而代之的是，我在第一個測試版就支援了[匯出功能](https://chasing.everflow.biz/support/)，我希望來用 app 的使用者隨時可以離開。（不過匯入倒是到現在都還沒實作哈哈⋯）
 
-<img src="/images/chasinglist-ios-export-settings.jpg" alt="ChasingList 設定裡的匯出功能" width="320" style="margin: 0 auto;" loading="lazy" />
+<img src="/images/chasinglist-ios-export-settings.jpg" alt="ChasingList 設定裡的匯出功能" width="320" style="margin: 0 auto 24px;" loading="lazy" />
 
 之後也打算開發「自動匯出到某某 Drive」的功能～
 
