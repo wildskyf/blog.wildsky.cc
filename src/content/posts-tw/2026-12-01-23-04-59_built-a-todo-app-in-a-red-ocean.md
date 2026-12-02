@@ -56,9 +56,10 @@ ChasingList 大部分的程式都是 Claude 寫的。即便如此，這個 App �
 
 Apple 在上架時還會幫開發者產生一個 App is launched 影片，看起來真是儀式感滿滿。
 
-<video src="/images/chasinglist-app-is-launched.mp4" width="320" style="display: block; margin: 0 auto 24px;" controls playsinline preload="metadata"></video>
-
-<img src="/images/chasinglist-ios-quick-add.jpg" alt="ChasingList iOS App 打開就能新增待辦" width="320" style="margin: 0 auto;" loading="lazy" />
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 16px; margin: 0 0 24px;">
+<video src="/images/chasinglist-app-is-launched.mp4" width="320" style="margin: 0;" controls playsinline preload="metadata"></video>
+<img src="/images/chasinglist-ios-quick-add.jpg" alt="ChasingList iOS App 打開就能新增待辦" width="320" style="margin: 0;" loading="lazy" />
+</div>
 
 ### 現在每天都在用 Claude 來跟我的 ChasingList 互動
 

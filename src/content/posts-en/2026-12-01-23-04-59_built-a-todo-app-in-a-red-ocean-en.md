@@ -55,9 +55,10 @@ But I really did spend a lot of time tuning the UI and deciding which features t
 
 When your app launches, Apple even generates an "App is launched" video for you. It really feels like a ceremony.
 
-<video src="/images/chasinglist-app-is-launched.mp4" width="320" style="display: block; margin: 0 auto 24px;" controls playsinline preload="metadata"></video>
-
-<img src="/images/chasinglist-ios-quick-add.jpg" alt="ChasingList iOS app opening straight to the input bar" width="320" style="margin: 0 auto;" loading="lazy" />
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 16px; margin: 0 0 24px;">
+<video src="/images/chasinglist-app-is-launched.mp4" width="320" style="margin: 0;" controls playsinline preload="metadata"></video>
+<img src="/images/chasinglist-ios-quick-add.jpg" alt="ChasingList iOS app opening straight to the input bar" width="320" style="margin: 0;" loading="lazy" />
+</div>
 
 ### Now I use Claude to interact with my ChasingList every day
 
