@@ -10,6 +10,8 @@ const postSchema = z.object({
   excerpt: z.string().optional(),
   feature_image: z.string().nullable().optional(),
   feature_image_caption: z.string().nullable().optional(),
+  // Show the cover wider than the text column
+  feature_image_wide: z.boolean().optional(),
   guid: z.string().optional(),
   updated: z.coerce.date().optional(),
   tags: z.array(z.string()).optional(),

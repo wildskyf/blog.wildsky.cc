@@ -6,6 +6,7 @@ import SeriesBanner from '@/components/SeriesBanner.astro';
 const {
   feature_image_url,
   feature_image_caption,
+  feature_image_wide = false,
   date,
   title,
   lang,
@@ -83,7 +84,7 @@ const anchorLabel = currentLocale === 'en' ? 'Link to this section:' : '連結�
 
   {
     feature_image_url && (
-      <figure class="ds-figure">
+      <figure class:list={['ds-figure', { 'ds-figure--wide': feature_image_wide }]}>
         <img src={feature_image_url} alt={feature_image_alt} width="750" height="410" />
         {feature_image_caption && <figcaption set:html={feature_image_caption} />}
       </figure>
@@ -268,6 +269,14 @@ const anchorLabel = currentLocale === 'en' ? 'Link to this section:' : '連結�
   /* 首圖：無圓角、無底色塊，只有一條細線 */
   .ds-figure {
     margin: 0 0 40px;
+  }
+
+  /* Opt-in wide cover (frontmatter feature_image_wide): breaks out of the 720px column
+     to at most 1080px, centred on the column, never wider than the viewport gutters. */
+  .ds-figure--wide {
+    --wide: min(1080px, 100vw - var(--page-gutter) * 2);
+    width: var(--wide);
+    margin-left: calc((100% - var(--wide)) / 2);
   }
 
   .ds-figure img {

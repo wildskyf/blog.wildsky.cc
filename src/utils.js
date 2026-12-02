@@ -52,6 +52,7 @@ export const articleMapper = (post_info) => {
     abs_feature_image: featureImage ? `${base_url}/images/${featureImage}` : '',
     feature_image_url: featureImage ? `/images/${featureImage}` : '',
     feature_image_caption: post_info.data.feature_image_caption ?? null,
+    feature_image_wide: post_info.data.feature_image_wide ?? false,
     excerpt: post_info.data.excerpt,
     tags: post_info.data.tags || [],
     category: post_info.data.category || null,

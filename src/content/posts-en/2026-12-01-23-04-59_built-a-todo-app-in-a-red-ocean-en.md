@@ -5,6 +5,7 @@ slug: "built-a-todo-app-in-a-red-ocean-en"
 translationKey: "built-a-todo-app-in-a-red-ocean"
 excerpt: "There will always be a hundred excuses, but only by actually getting your hands dirty can you turn an idea into reality."
 feature_image: "chasinglist-cover-web-and-iphone.jpg"
+feature_image_wide: true
 guid: "built-a-todo-app-in-a-red-ocean-en"
 tags: ["ChasingList", "AI"]
 ---
