@@ -4,6 +4,7 @@ date: 2026-12-01T23:04:59+08:00
 slug: "built-a-todo-app-in-a-red-ocean-en"
 translationKey: "built-a-todo-app-in-a-red-ocean"
 excerpt: "There will always be a hundred excuses, but only by actually getting your hands dirty can you turn an idea into reality."
+feature_image: "chasinglist-cover-web-and-iphone.jpg"
 guid: "built-a-todo-app-in-a-red-ocean-en"
 tags: ["ChasingList", "AI"]
 ---
@@ -30,6 +31,8 @@ So I started building [ChasingList](https://chasing.everflow.biz/en/).
 
 Right now there's an [iOS app](https://apps.apple.com/us/app/chasinglist/id6837705140) and a [web](https://chasinglist.everflow.biz) version, and I'll probably build the other platforms one by one over time.
 
+![ChasingList web app showing a list](/images/chasinglist-web-list-home.jpg)
+
 Here are a few notes from along the way:
 
 ### When I was about 80% done, Microsoft announced it was shutting down To Do
@@ -52,7 +55,9 @@ But I really did spend a lot of time tuning the UI and deciding which features t
 
 When your app launches, Apple even generates an "App is launched" video for you. It really feels like a ceremony.
 
-<video src="/images/chasinglist-app-is-launched.mp4" controls playsinline preload="metadata"></video>
+<video src="/images/chasinglist-app-is-launched.mp4" width="320" style="display: block; margin: 0 auto 24px;" controls playsinline preload="metadata"></video>
+
+<img src="/images/chasinglist-ios-quick-add.jpg" alt="ChasingList iOS app opening straight to the input bar" width="320" style="margin: 0 auto;" loading="lazy" />
 
 ### Now I use Claude to interact with my ChasingList every day
 
@@ -76,6 +81,8 @@ I also considered going file-over-app, but because I wanted multi-user collabora
 
 Instead, I supported an [export feature](https://chasing.everflow.biz/en/support/) from the very first beta. I want people who use the app to be able to leave at any time. (Though I still haven't implemented import, haha...)
 
+<img src="/images/chasinglist-ios-export-settings.jpg" alt="Export options in ChasingList settings" width="320" style="margin: 0 auto;" loading="lazy" />
+
 I'm also planning to build automatic export to some cloud drive later～
 
 ### Feature voting
@@ -85,6 +92,8 @@ Once, while chatting with my partner, she suggested letting users decide which f
 I thought that was brilliant!
 
 So I added a [voting](https://chasinglist.everflow.biz/vote) feature so users can make their voices heard. (Paid users can even boost!)
+
+![ChasingList feature voting page](/images/chasinglist-web-feature-voting.jpg)
 
 ---
 

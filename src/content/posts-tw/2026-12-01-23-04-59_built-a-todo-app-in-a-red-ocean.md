@@ -4,6 +4,7 @@ date: 2026-12-01T23:04:59+08:00
 slug: "built-a-todo-app-in-a-red-ocean"
 translationKey: "built-a-todo-app-in-a-red-ocean"
 excerpt: "藉口總是能有一百個，但真正開始弄髒雙手，才能把想法變成現實。"
+feature_image: "chasinglist-cover-web-and-iphone.jpg"
 guid: "built-a-todo-app-in-a-red-ocean"
 category: "生活體驗"
 tags: ["ChasingList", "AI"]
@@ -31,6 +32,8 @@ tags: ["ChasingList", "AI"]
 
 目前是做了 [iOS App](https://apps.apple.com/tw/app/chasinglist/id6837705140) 和 [web](https://chasinglist.everflow.biz) 兩個版本，之後應該會再慢慢把其他平台一個一個開發起來。
 
+![ChasingList 網頁版的清單畫面](/images/chasinglist-web-list-home.jpg)
+
 下面來分享一下一些小記錄：
 
 ### 開發完大概八成功能的時候，微軟就宣布了他們要把 To Do App 關掉的消息
@@ -53,7 +56,9 @@ ChasingList 大部分的程式都是 Claude 寫的。即便如此，這個 App �
 
 Apple 在上架時還會幫開發者產生一個 App is launched 影片，看起來真是儀式感滿滿。
 
-<video src="/images/chasinglist-app-is-launched.mp4" controls playsinline preload="metadata"></video>
+<video src="/images/chasinglist-app-is-launched.mp4" width="320" style="display: block; margin: 0 auto 24px;" controls playsinline preload="metadata"></video>
+
+<img src="/images/chasinglist-ios-quick-add.jpg" alt="ChasingList iOS App 打開就能新增待辦" width="320" style="margin: 0 auto;" loading="lazy" />
 
 ### 現在每天都在用 Claude 來跟我的 ChasingList 互動
 
@@ -77,6 +82,8 @@ Apple 在上架時還會幫開發者產生一個 App is launched 影片，看起
 
 取而代之的是，我在第一個測試版就支援了[匯出功能](https://chasing.everflow.biz/support/)，我希望來用 app 的使用者隨時可以離開。（不過匯入倒是到現在都還沒實作哈哈⋯）
 
+<img src="/images/chasinglist-ios-export-settings.jpg" alt="ChasingList 設定裡的匯出功能" width="320" style="margin: 0 auto;" loading="lazy" />
+
 之後也打算開發「自動匯出到某某 Drive」的功能～
 
 ### 功能投票
@@ -86,6 +93,8 @@ Apple 在上架時還會幫開發者產生一個 App is launched 影片，看起
 我覺得超讚！
 
 因此我也開了[投票](https://chasinglist.everflow.biz/vote)的功能讓使用者能表達心聲。（付費使用者還能 boost！）
+
+![ChasingList 功能投票頁](/images/chasinglist-web-feature-voting.jpg)
 
 ---
 
