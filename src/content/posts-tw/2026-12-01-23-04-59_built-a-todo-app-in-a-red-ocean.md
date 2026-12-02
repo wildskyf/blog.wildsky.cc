@@ -2,6 +2,7 @@
 title: "雖然是紅海，但我還是做了 To-do App：ChasingList"
 date: 2026-12-01T23:04:59+08:00
 slug: "built-a-todo-app-in-a-red-ocean"
+translationKey: "built-a-todo-app-in-a-red-ocean"
 excerpt: "藉口總是能有一百個，但真正開始弄髒雙手，才能把想法變成現實。"
 guid: "built-a-todo-app-in-a-red-ocean"
 category: "生活體驗"
