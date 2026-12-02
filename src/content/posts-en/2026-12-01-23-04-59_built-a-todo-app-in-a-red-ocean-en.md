@@ -44,7 +44,7 @@ When Microsoft bought Wunderlist in 2015, I already saw the day it would be shut
 
 But I never expected them to [shut down To Do as well](https://support.microsoft.com/en-au/planner/to-do-to-planner). I don't know why.
 
-Still, maybe this is some kind of fate (?), the universe telling me: now's your chance! ([Moving from Microsoft To Do](https://chasing.everflow.biz/en/from-todo/))
+Still, maybe this is some kind of fate (?), the universe telling me: now's your chance! ([Moving from Microsoft To Do](https://chasing.everflow.biz/en/from-todo/), [Microsoft To Do is going away. Where should your lists go?](https://chasing.everflow.biz/en/blog/microsoft-to-do-retiring/))
 
 That said, this is still a red ocean, so I should probably focus on meeting my own needs first.
 

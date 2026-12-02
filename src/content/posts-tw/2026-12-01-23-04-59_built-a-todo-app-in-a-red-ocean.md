@@ -45,7 +45,7 @@ tags: ["ChasingList", "AI"]
 
 但沒想到他們連 [To Do App 也收掉了](https://support.microsoft.com/en-au/planner/to-do-to-planner)。不知道是什麼原因。
 
-不過這大概也是某種天意（？），上天在跟我說：大好時機來了！（[從 Microsoft To Do 搬過來](https://chasing.everflow.biz/from-todo/)）
+不過這大概也是某種天意（？），上天在跟我說：大好時機來了！（[從 Microsoft To Do 搬過來](https://chasing.everflow.biz/from-todo/)、[Microsoft To Do 要停用了，可以搬去哪](https://chasing.everflow.biz/blog/microsoft-to-do-retiring/)）
 
 不過這個應用仍是紅海，可能還是優先專注滿足自己的需求吧。
 
